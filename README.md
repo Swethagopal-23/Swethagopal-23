@@ -1,8 +1,9 @@
-- 👋 Hi, I’m Swetha
-- 👀 I’m interested in Data Science and Machine Learning
-- 🌱 I’m currently learning more about Deep Learning and Natural Language Processing
-- 💞️ I’m looking to collaborate on projects that involve innovative applications of AI and Data Science
-- 📫 How to reach me:>>Email: gswetha2312@gmail.com  >>LinkedIn: www.linkedin.com/in/swetha-gopal2312                   
+👋 Hi, I’m Swetha
+  
+Building Python-based AI applications, NLP/NER pipelines, and LLM integrations (1.5+ years of experience).
+**Core Stack:** Python • FastAPI • GLiNER • spaCy • Qwen3 • Claude • AWS Bedrock • vLLM • Docker
+  
+📫 How to reach me:>>Email: gswetha2312@gmail.com  >>LinkedIn: www.linkedin.com/in/swetha-gopal2312                   
 
 
 
