@@ -1,6 +1,6 @@
 👋 Hi, I’m Swetha
   
-Building Python-based AI applications, NLP/NER pipelines, and LLM integrations (1.5+ years of experience).
+Building Python-based AI applications, NLP, and LLM integrations.
 **Core Stack:** Python • FastAPI • GLiNER • spaCy • Qwen3 • Claude • AWS Bedrock • vLLM • Docker
   
 📫 How to reach me:>>Email: gswetha2312@gmail.com  >>LinkedIn: www.linkedin.com/in/swetha-gopal2312                   
